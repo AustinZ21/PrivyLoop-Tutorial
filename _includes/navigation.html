@@ -1,0 +1,17 @@
+<nav class="tutorial-nav" id="tutorial-nav">
+  <h2>Chapters</h2>
+  <ul>
+    <li><a href="{{ site.baseurl }}/"{% if page.url == "/" %} aria-current="page"{% endif %}>Overview</a></li>
+    <li><a href="{{ site.baseurl }}/01_product_surfaces_.html"{% if page.url contains "01_product_surfaces_" %} aria-current="page"{% endif %}>01. Product Surfaces</a></li>
+    <li><a href="{{ site.baseurl }}/02_dashboard_experience_.html"{% if page.url contains "02_dashboard_experience_" %} aria-current="page"{% endif %}>02. Dashboard Experience</a></li>
+    <li><a href="{{ site.baseurl }}/03_auth_and_protected_routes_.html"{% if page.url contains "03_auth_and_protected_routes_" %} aria-current="page"{% endif %}>03. Auth & Protected Routes</a></li>
+    <li><a href="{{ site.baseurl }}/04_data_model_and_storage_.html"{% if page.url contains "04_data_model_and_storage_" %} aria-current="page"{% endif %}>04. Data Model & Storage</a></li>
+    <li><a href="{{ site.baseurl }}/05_scraping_engine_.html"{% if page.url contains "05_scraping_engine_" %} aria-current="page"{% endif %}>05. Scraping Engine</a></li>
+    <li><a href="{{ site.baseurl }}/06_platform_registry_and_scrapers_.html"{% if page.url contains "06_platform_registry_and_scrapers_" %} aria-current="page"{% endif %}>06. Platform Registry & Scrapers</a></li>
+    <li><a href="{{ site.baseurl }}/07_ai_analysis_pipeline_.html"{% if page.url contains "07_ai_analysis_pipeline_" %} aria-current="page"{% endif %}>07. AI Analysis Pipeline</a></li>
+    <li><a href="{{ site.baseurl }}/08_browser_extension_.html"{% if page.url contains "08_browser_extension_" %} aria-current="page"{% endif %}>08. Browser Extension</a></li>
+    <li><a href="{{ site.baseurl }}/09_spec_driven_workflow_.html"{% if page.url contains "09_spec_driven_workflow_" %} aria-current="page"{% endif %}>09. Spec-Driven Workflow</a></li>
+    <li><a href="{{ site.baseurl }}/10_graphify_navigation_.html"{% if page.url contains "10_graphify_navigation_" %} aria-current="page"{% endif %}>10. Graphify Navigation</a></li>
+  </ul>
+</nav>
+
